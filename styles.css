@@ -80,6 +80,7 @@ ul li a {
   align-items: center;
 }
 
+/* TITLES */
 .subtitle {
   color: #2575fc;
   font-weight: 600;
@@ -93,6 +94,7 @@ ul li a {
   -webkit-text-fill-color: transparent;
 }
 
+/* DESCRIPTION */
 .description {
   margin-top: 10px;
   color: #222;
@@ -151,33 +153,26 @@ button {
   gap: 22px;
 }
 
-/* FIXED CARD HEIGHT — UNIVERSAL (Education + Projects + Skills) */
+/* CARD FIX */
 .card,
-.edu-card,
-.project-card {
+.edu-card {
   padding: 22px;
   background: rgba(255,255,255,0.25);
   border-radius: 16px;
+  min-height: 260px;
   backdrop-filter: blur(10px);
   transition: 0.3s;
   cursor: pointer;
-
-  /* UNIFIED HEIGHT FIX */
-  min-height: 330px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
 }
 
 .card:hover,
-.edu-card:hover,
-.project-card:hover {
+.edu-card:hover {
   transform: translateY(-8px);
 }
 
-/* EDUCATION CARD FIX (Academic Background) */
-.edu-card {
-  min-height: 260px;   /* NOW NORMAL HEIGHT */
+.card img {
+  width: 100%;
+  border-radius: 12px;
 }
 
 /* GPA BOX */
@@ -190,20 +185,20 @@ button {
   width: fit-content;
 }
 
-/* SLIDER (PROJECTS) */
+/* SLIDER */
 .slider {
   position: relative;
-  height: 200px;       /* FIXED SMALLER HEIGHT */
+  height: 200px;
   overflow: hidden;
   border-radius: 14px;
 }
 
 .slide {
   width: 100%;
-  height: 200px;       /* MATCHED */
+  height: 200px;
   object-fit: cover;
-  border-radius: 14px;
   display: none;
+  border-radius: 14px;
 }
 
 .slide.active {

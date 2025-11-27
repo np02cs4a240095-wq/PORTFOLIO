@@ -28,18 +28,23 @@
     </div>
   </nav>
 
+  <!-- HOME SECTION -->
   <section class="section" id="home">
     <div class="section__container">
+      
       <div class="content">
         <p class="subtitle">HELLO</p>
         <h1 class="title">I'm <span>Pramisha<br>A Web Developer</span></h1>
+
         <p class="description">
-          I am Pramisha Aryal, a BSc (Hons) Computer Science student...
+          I am Pramisha Aryal, a BSc (Hons) Computer Science student.  
+          My 1-year journey in tech has been full of learning, growth, and real projects.
+          I explored programming, UI design, flight simulation, interactive apps, and more.
         </p>
 
         <div class="action__btns">
           <button class="hire__me">Hire Me</button>
-          <button class="portfolio-btn">Portfolio</button>
+          <button class="portfolio-btn" onclick="document.querySelector('#portfolio').scrollIntoView()">Portfolio</button>
         </div>
       </div>
 
@@ -49,6 +54,7 @@
     </div>
   </section>
 
+  <!-- SKILLS -->
   <section class="section" id="skills">
     <div class="section__container">
       <div class="content">
@@ -56,30 +62,16 @@
         <h2 class="title">Core Skills</h2>
 
         <div class="skills-bars">
-          <div class="bar">
-            <span>HTML</span>
-            <div class="progress" data-progress="95"></div>
-          </div>
-
-          <div class="bar">
-            <span>CSS</span>
-            <div class="progress" data-progress="85"></div>
-          </div>
-
-          <div class="bar">
-            <span>JavaScript</span>
-            <div class="progress" data-progress="75"></div>
-          </div>
-
-          <div class="bar">
-            <span>API</span>
-            <div class="progress" data-progress="60"></div>
-          </div>
+          <div class="bar"><span>HTML</span><div class="progress" data-progress="95"></div></div>
+          <div class="bar"><span>CSS</span><div class="progress" data-progress="85"></div></div>
+          <div class="bar"><span>JavaScript</span><div class="progress" data-progress="75"></div></div>
+          <div class="bar"><span>API</span><div class="progress" data-progress="60"></div></div>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- EDUCATION -->
   <section class="section" id="education">
     <div class="section__container">
       <p class="subtitle">EDUCATION</p>
@@ -107,49 +99,46 @@
     </div>
   </section>
 
+  <!-- PORTFOLIO -->
   <section class="section" id="portfolio">
     <div class="section__container">
       <p class="subtitle">PORTFOLIO</p>
       <h2 class="title">Projects</h2>
 
       <div class="grid">
-        <div class="card project" data-link="#">
+        <div class="card project" data-link="https://np02cs4a240095-wq.github.io/portfoilo_pramisha/">
           <img src="project1.jpg">
-          <h3>Project 1</h3>
+          <h3>Portfolio Website</h3>
         </div>
 
-        <div class="card project" data-link="#">
+        <div class="card project" data-link="https://np02cs4a240095-wq.github.io/Weather-App/">
           <img src="project2.jpg">
-          <h3>Project 2</h3>
+          <h3>Weather App</h3>
         </div>
 
-        <div class="card project" data-link="#">
+        <div class="card project" data-link="https://np02cs4a240095-wq.github.io/movieapp/">
           <img src="project3.jpg">
-          <h3>Project 3</h3>
+          <h3>Movie App</h3>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- MEDIA -->
   <section class="section" id="media">
     <div class="section__container">
       <p class="subtitle">MEDIA</p>
       <h2 class="title">Video • Audio • Canvas</h2>
 
       <div class="grid">
-        <video width="300" controls>
-          <source src="Pokémon Kids.mp4" type="video/mp4">
-        </video>
-
-        <audio controls>
-          <source src="Pokémon Kids.mp3" type="audio/mpeg">
-        </audio>
-
+        <video width="300" controls><source src="Pokémon Kids.mp4" type="video/mp4"></video>
+        <audio controls><source src="Pokémon Kids.mp3" type="audio/mpeg"></audio>
         <canvas id="myCanvas" width="300" height="200"></canvas>
       </div>
     </div>
   </section>
 
+  <!-- SLIDER -->
   <section class="section" id="slider">
     <div class="section__container">
       <div class="slider">
@@ -162,7 +151,7 @@
     </div>
   </section>
 
-  <!-- FIXED CONTACT FORM -->
+  <!-- CONTACT -->
   <section class="section" id="contact">
     <div class="section__container">
       <p class="subtitle">CONTACT</p>
