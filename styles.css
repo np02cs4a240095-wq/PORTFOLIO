@@ -1,0 +1,275 @@
+/* GOOGLE FONT */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+  color: #222;
+  transition: 0.5s;
+}
+
+/* DARK MODE */
+.dark-mode {
+  background: linear-gradient(135deg, #141e30, #243b55);
+  color: #eee;
+}
+
+/* NAVBAR */
+nav {
+  width: 100%;
+  position: fixed;
+  top: 0;
+  padding: 18px;
+  background: rgba(255,255,255,0.25);
+  backdrop-filter: blur(10px);
+  z-index: 999;
+}
+
+.nav__content {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo a {
+  font-size: 1.8rem;
+  font-weight: 700;
+  text-decoration: none;
+  background: linear-gradient(45deg, #6a11cb, #2575fc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+ul {
+  display: flex;
+  list-style: none;
+  gap: 22px;
+}
+
+ul li a {
+  color: #000;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* SECTION */
+.section {
+  padding-top: 130px;
+  padding-bottom: 50px;
+  display: flex;
+  justify-content: center;
+}
+
+.section__container {
+  max-width: 1200px;
+  padding: 40px;
+  background: rgba(255,255,255,0.25);
+  backdrop-filter: blur(10px);
+  border-radius: 18px;
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
+
+.subtitle {
+  color: #2575fc;
+  font-weight: 600;
+}
+
+.title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  background: linear-gradient(45deg, #6a11cb, #2575fc);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.description {
+  margin-top: 10px;
+  color: #222;
+  font-size: 1rem;
+}
+
+/* PROFILE IMAGE */
+.image img {
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 6px solid #fff;
+  box-shadow: 0 0 25px rgba(0,0,0,0.2);
+}
+
+/* BUTTONS */
+.action__btns {
+  margin-top: 20px;
+  display: flex;
+  gap: 15px;
+}
+
+button {
+  padding: 12px 22px;
+  border-radius: 25px;
+  cursor: pointer;
+  border: none;
+  transition: 0.3s;
+}
+
+.hire__me {
+  background: linear-gradient(45deg, #6a11cb, #2575fc);
+  color: #fff;
+}
+
+.hire__me:hover {
+  transform: scale(1.07);
+}
+
+.portfolio-btn {
+  border: 2px solid #6a11cb;
+  color: #6a11cb;
+  background: transparent;
+}
+
+.portfolio-btn:hover {
+  background: #6a11cb;
+  color: #fff;
+}
+
+/* GRID */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px,1fr));
+  gap: 22px;
+}
+
+/* FIXED CARD HEIGHT — UNIVERSAL (Education + Projects + Skills) */
+.card,
+.edu-card,
+.project-card {
+  padding: 22px;
+  background: rgba(255,255,255,0.25);
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  transition: 0.3s;
+  cursor: pointer;
+
+  /* UNIFIED HEIGHT FIX */
+  min-height: 330px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card:hover,
+.edu-card:hover,
+.project-card:hover {
+  transform: translateY(-8px);
+}
+
+/* EDUCATION CARD FIX (Academic Background) */
+.edu-card {
+  min-height: 260px;   /* NOW NORMAL HEIGHT */
+}
+
+/* GPA BOX */
+.gpa-box {
+  margin-top: 10px;
+  background: linear-gradient(45deg, #6a11cb, #2575fc);
+  padding: 6px 12px;
+  color: #fff;
+  border-radius: 12px;
+  width: fit-content;
+}
+
+/* SLIDER (PROJECTS) */
+.slider {
+  position: relative;
+  height: 200px;       /* FIXED SMALLER HEIGHT */
+  overflow: hidden;
+  border-radius: 14px;
+}
+
+.slide {
+  width: 100%;
+  height: 200px;       /* MATCHED */
+  object-fit: cover;
+  border-radius: 14px;
+  display: none;
+}
+
+.slide.active {
+  display: block;
+}
+
+.prev,
+.next {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(0,0,0,0.5);
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+/* CONTACT FORM */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input,
+textarea {
+  padding: 12px;
+  border-radius: 12px;
+  border: 2px solid rgba(0,0,0,0.2);
+  font-size: 1rem;
+}
+
+form button {
+  background: linear-gradient(45deg, #6a11cb, #2575fc);
+  color: white;
+  font-weight: 600;
+}
+
+/* BACK TO TOP */
+#backToTop {
+  position: fixed;
+  right: 15px;
+  bottom: 15px;
+  padding: 12px;
+  border-radius: 50%;
+  border: none;
+  background: linear-gradient(45deg, #6a11cb, #2575fc);
+  color: #fff;
+  cursor: pointer;
+  display: none;
+}
+
+/* THEME BUTTON */
+#themeToggle {
+  position: fixed;
+  left: 15px;
+  bottom: 15px;
+  padding: 10px 18px;
+  border-radius: 18px;
+  border: none;
+  background: black;
+  color: white;
+  cursor: pointer;
+}

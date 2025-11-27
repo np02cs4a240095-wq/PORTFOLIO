@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pramisha | Portfolio</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <nav>
+    <div class="nav__content">
+      <div class="logo"><a href="#">Pramisha Aryal</a></div>
+      <input type="checkbox" id="check">
+      <label for="check" class="checkbox"><i class="ri-menu-line"></i></label>
+
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#portfolio">Projects</a></li>
+        <li><a href="#media">Media</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="section" id="home">
+    <div class="section__container">
+      <div class="content">
+        <p class="subtitle">HELLO</p>
+        <h1 class="title">I'm <span>Pramisha<br>A Web Developer</span></h1>
+        <p class="description">
+          I am Pramisha Aryal, a BSc (Hons) Computer Science student...
+        </p>
+
+        <div class="action__btns">
+          <button class="hire__me">Hire Me</button>
+          <button class="portfolio-btn">Portfolio</button>
+        </div>
+      </div>
+
+      <div class="image">
+        <img src="photo.jpg" alt="profile">
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="skills">
+    <div class="section__container">
+      <div class="content">
+        <p class="subtitle">SKILLS</p>
+        <h2 class="title">Core Skills</h2>
+
+        <div class="skills-bars">
+          <div class="bar">
+            <span>HTML</span>
+            <div class="progress" data-progress="95"></div>
+          </div>
+
+          <div class="bar">
+            <span>CSS</span>
+            <div class="progress" data-progress="85"></div>
+          </div>
+
+          <div class="bar">
+            <span>JavaScript</span>
+            <div class="progress" data-progress="75"></div>
+          </div>
+
+          <div class="bar">
+            <span>API</span>
+            <div class="progress" data-progress="60"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="education">
+    <div class="section__container">
+      <p class="subtitle">EDUCATION</p>
+      <h2 class="title">Academic Background</h2>
+
+      <div class="grid education">
+        <div class="edu-card">
+          <h3>Pokhariya School</h3>
+          <p>Secondary Level</p>
+          <div class="gpa-box">GPA: 3.55</div>
+        </div>
+
+        <div class="edu-card">
+          <h3>Shikshadeep College</h3>
+          <p>+2 Level</p>
+          <div class="gpa-box">GPA: 3.30</div>
+        </div>
+
+        <div class="edu-card">
+          <h3>Biratnagar International College</h3>
+          <p>BSc (Hons) Computer Science</p>
+          <div class="gpa-box">-</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="portfolio">
+    <div class="section__container">
+      <p class="subtitle">PORTFOLIO</p>
+      <h2 class="title">Projects</h2>
+
+      <div class="grid">
+        <div class="card project" data-link="#">
+          <img src="project1.jpg">
+          <h3>Project 1</h3>
+        </div>
+
+        <div class="card project" data-link="#">
+          <img src="project2.jpg">
+          <h3>Project 2</h3>
+        </div>
+
+        <div class="card project" data-link="#">
+          <img src="project3.jpg">
+          <h3>Project 3</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="media">
+    <div class="section__container">
+      <p class="subtitle">MEDIA</p>
+      <h2 class="title">Video • Audio • Canvas</h2>
+
+      <div class="grid">
+        <video width="300" controls>
+          <source src="Pokémon Kids.mp4" type="video/mp4">
+        </video>
+
+        <audio controls>
+          <source src="Pokémon Kids.mp3" type="audio/mpeg">
+        </audio>
+
+        <canvas id="myCanvas" width="300" height="200"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="slider">
+    <div class="section__container">
+      <div class="slider">
+        <img src="img1.jpg" class="slide active">
+        <img src="img2.jpg" class="slide">
+
+        <button class="prev">❮</button>
+        <button class="next">❯</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIXED CONTACT FORM -->
+  <section class="section" id="contact">
+    <div class="section__container">
+      <p class="subtitle">CONTACT</p>
+      <h2 class="title">Send Message</h2>
+
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Name" required>
+        <input type="email" id="email" placeholder="Email" required>
+        <textarea id="message" placeholder="Message" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+
+      <div id="formMessage"></div>
+    </div>
+  </section>
+
+  <button id="backToTop">↑</button>
+  <button id="themeToggle">Dark Mode</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
