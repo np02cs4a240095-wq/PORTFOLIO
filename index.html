@@ -11,6 +11,7 @@
 
 <body>
 
+  <!-- NAVBAR -->
   <nav>
     <div class="nav__content">
       <div class="logo"><a href="#">Pramisha Aryal</a></div>
@@ -28,31 +29,43 @@
     </div>
   </nav>
 
-  <!-- HOME SECTION -->
-  <section class="section" id="home">
-    <div class="section__container">
-      
-      <div class="content">
-        <p class="subtitle">HELLO</p>
-        <h1 class="title">I'm <span>Pramisha<br>A Web Developer</span></h1>
+  <!-- ABOUT SECTION -->
+<section class="section" id="about">
+  <div class="section__container">
 
-        <p class="description">
-          I am Pramisha Aryal, a BSc (Hons) Computer Science student.  
-          My 1-year journey in tech has been full of learning, growth, and real projects.
-          I explored programming, UI design, flight simulation, interactive apps, and more.
-        </p>
+    <div class="content">
+      <p class="subtitle">ABOUT ME</p>
+      <h2 class="title">Who I Am</h2>
 
-        <div class="action__btns">
-          <button class="hire__me">Hire Me</button>
-          <button class="portfolio-btn" onclick="document.querySelector('#portfolio').scrollIntoView()">Portfolio</button>
-        </div>
-      </div>
+      <p class="description">
+        I am Pramisha Aryal, a passionate Computer Science student with a 1-year journey in
+        programming, UI/UX, simulations, and interactive applications. I enjoy learning new
+        technologies, building modern websites, and working on real projects.
+      </p>
 
-      <div class="image">
-        <img src="photo.jpg" alt="profile">
+      <br>
+
+      <h2 class="title small-title">Flexbox & Grid (Short Notes)</h2>
+      <p class="description">
+        <strong>Flexbox:</strong> Best for aligning items in one direction (row/column).
+        <br><br>
+        <strong>Grid:</strong> Used for full layouts with rows + columns.
+        <br><br>
+        <strong>Why I Chose Grid:</strong> Clean, balanced, and responsive layout.
+      </p>
+
+      <div class="action__btns">
+        <button class="hire__me">Hire Me</button>
+        <button class="portfolio-btn" onclick="document.querySelector('#portfolio').scrollIntoView()">Portfolio</button>
       </div>
     </div>
-  </section>
+
+    <div class="image">
+      <img src="photo.jpg" alt="profile">
+    </div>
+
+  </div>
+</section>
 
   <!-- SKILLS -->
   <section class="section" id="skills">
@@ -74,6 +87,7 @@
   <!-- EDUCATION -->
   <section class="section" id="education">
     <div class="section__container">
+      <div class="content">
       <p class="subtitle">EDUCATION</p>
       <h2 class="title">Academic Background</h2>
 
@@ -96,6 +110,7 @@
           <div class="gpa-box">-</div>
         </div>
       </div>
+    </div>
     </div>
   </section>
 
